@@ -1,1 +1,3 @@
-# tds-2026-sep-ga6-1797461609
+# The chart without a CSV
+
+Extract exact revenue from an interactive chart and publish a public GitHub report.json.
