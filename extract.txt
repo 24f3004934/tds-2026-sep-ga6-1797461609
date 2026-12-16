@@ -1,0 +1,9 @@
+import json
+import requests
+from bs4 import BeautifulSoup
+import re
+
+# Instructions to extract exact revenue from an interactive chart and publish to report.json
+# 1. Fetch the chart page URL.
+# 2. Extract assignment ID and revenue values mapped to date codes.
+# 3. Output JSON with format: {"assignment":"YOUR-ID","values":{"D01":12345,"D02":67890}}
